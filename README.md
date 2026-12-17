@@ -11,13 +11,13 @@
 
 ## About Me
 
-I'm an interdisciplinary machine learning engineer and researcher with a focus on computer vision. My work has taken me from Texas highways (TxDOT-funded crack detection using CNNs and transformers) to low Earth orbit — segmenting corrosion in metal samples collected aboard the ISS during SpaceX-21.
+I am a machine learning engineer and researcher focused on computer vision. I recently completed my M.S. in Computer Science at Texas State University. My research includes TxDOT-funded pavement crack detection with CNNs and transformers, and corrosion segmentation on metal samples flown to the ISS on SpaceX-21.
 
 ---
 
 ## Current Focus
 
-- M.S. Computer Science at Texas State University (Dec. 2026)
+- M.S. Computer Science, Texas State University (Dec. 2026)
 - Scalable applied machine learning and domain-specific systems
 - Multi-modal ML for cancer genomics
 

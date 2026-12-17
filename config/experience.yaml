@@ -39,15 +39,13 @@
       communication systems enabling real-time synchronization across multiple game servers, 
       Minecraft versions, and platforms.
     - >-
-      Delivered 20 custom projects and enhanced 46 existing codebases,
-      building strong instincts for rapidly reading and extending legacy
-      systems.
+      Delivered 20 custom projects and enhanced 46 existing codebases.
 
 - type: edu
   title: M.S. Computer Science
   org: Texas State University
   location: San Marcos, TX
-  period: Dec 2026 (expected)
+  period: Dec 2026
   bullets:
     - "Research focus: scalable applied machine learning and domain-specific systems."
   coursework:

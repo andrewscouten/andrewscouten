@@ -1,14 +1,15 @@
 paragraphs:
   - >-
-    I'm an interdisciplinary machine learning engineer and researcher with a focus on computer vision.
-    My work has taken me from Texas highways (TxDOT-funded crack detection using CNNs
-    and transformers) to low Earth orbit — segmenting corrosion in metal samples
-    collected aboard the ISS during SpaceX-21 — with publications from both.
+    I am a machine learning engineer and researcher focused on computer vision.
+    I recently completed my M.S. in Computer Science at Texas State University.
+    My research includes TxDOT-funded pavement crack detection with CNNs and
+    transformers, and corrosion segmentation on metal samples flown to the ISS
+    on SpaceX-21. Both projects produced peer-reviewed publications. I like working
+    across the whole path from raw data to a working system.
   - >-
-    Outside the lab, I'm usually spending time with family, rolling dice in a D&D
-    campaign, or tinkering with my home lab. I play a lot of video games and I'm
-    always picking up something new — whether that's a language, a framework, or
-    just whatever rabbit hole caught my attention that week.
+    Outside of work I spend time with family and friends, play in a D&D campaign,
+    and tinker with my home lab. I enjoy continual learning, from new languages
+    and frameworks to hackathons in unfamiliar fields.
 facts:
   - label: Focus
     value: Applied Machine Learning & Data Pipelines
@@ -24,5 +25,4 @@ interests:
   - friends
   - D&D
   - home lab
-  - video games
   - learning new things

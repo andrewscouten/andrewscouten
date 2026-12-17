@@ -13,8 +13,8 @@ roles:
   - label: Full-Stack Developer
     accent: "var(--cyan)"
 bio: >-
-  M.S. Computer Science candidate at Texas State University. I build end-to-end
-  data pipelines and train models for real-world problems — from
+  M.S. Computer Science graduate, Texas State University. I build end-to-end
+  data pipelines and train models for real-world problems, from
   pavement crack detection to cancer genomics.
 cta:
   - label: View Projects
